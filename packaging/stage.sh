@@ -18,5 +18,5 @@ done
 cp "$native" "$prefix/data/roneseg/decoder/run"
 chmod 755 "$prefix/data/roneseg/decoder/run"
 ln -s ../../../../apps/ROneSeg "$prefix/data/deskbar/menu/Applications/R One-Seg"
-cp README.md README.ko.md README.en.md icon.png "$prefix/documentation/packages/roneseg/"
+cp README.md README.ja.md README.ko.md icon.png "$prefix/documentation/packages/roneseg/"
 cp captures/vaio-oneseg-2026-10-03.png "$prefix/documentation/packages/roneseg/captures/"

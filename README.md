@@ -2,29 +2,32 @@
 
 # R One-Seg
 
-Haiku OS 用の ISDB-T ワンセグ受信アプリです。日本国内向け Sony VAIO P (VGN-P70H) に内蔵されたチューナーモジュールを対象にしています。日本やブラジルなど、ISDB-T を採用している国でのみ使用できます。
+An ISDB-T One-Seg receiver for Haiku OS, designed for the tuner built into the
+Japanese Sony VAIO P (VGN-P70H). It can only be used in countries that use
+ISDB-T, such as Japan and Brazil.
 
-受信テストは日本のワンセグ放送でのみ実施しています。
+Reception has only been tested with OneSeg broadcasts in Japan.
 
-[日本語](README.md) · [한국어](README.ko.md) · [English](README.en.md)
+[English](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 
-![VAIO P の R One-Seg で実放送を受信・再生している画面](captures/vaio-oneseg-2026-10-03.png)
+![Live TV playing in R One-Seg on a VAIO P](captures/vaio-oneseg-2026-10-03.png)
 
-## VAIO 内での受信と再生
+## Reception and playback on the VAIO
 
-受信・USB リンクの復号・映像と音声の再生はすべて VAIO 内で処理します。
-起動時の受信機準備が終わってからアンテナを接続してスキャンし、チャンネルを
-クリックすると再生します。音量スライダーと全画面ボタンは画面下部にあります。
+Reception, USB link decryption, and video and audio playback all run on the VAIO.
+After the receiver finishes preparing at startup, connect the antenna and scan.
+Click a channel in the list to play it. The volume slider and fullscreen button
+are at the bottom of the window.
 
-## インストール
+## Installation
 
-VAIO P の 32 ビット Haiku では、次のコマンドでまとめてインストールできます:
+On a VAIO P running 32-bit Haiku, install the package with one command:
 
 ```sh
 curl -fsSL https://pkgman.rainygirl.com/install-all.sh | sh -s -- roneseg_x86
 ```
 
-ソースからインストールする場合:
+To install from source:
 
 ```sh
 git clone https://github.com/rainygirl/renkuos-roneseg.git
@@ -32,22 +35,23 @@ cd haiku-roneseg
 ./install.sh
 ```
 
-必要なパッケージと受信データを自動でインストールします。完了後、Deskbar の
-**R One-Seg** を起動してください。
+Required packages and receiver data are installed automatically. Once installation
+finishes, open **R One-Seg** from Deskbar.
 
-## キー操作
+## Keyboard shortcuts
 
-| | |
+| Key | Action |
 |---|---|
-| Up / Down | チャンネル選択の移動 (再選局はしない) |
-| Enter | 選択したチャンネルを選局 |
-| Command-F | 拡大表示の切り替え |
-| Command-Shift-F | 全画面表示の切り替え |
-| Esc | 全画面表示から戻る |
-| Command-U | USB デバイスの報告 |
-| Command-. | 停止 |
+| Up / Down | Select a channel without tuning |
+| Enter | Tune to the selected channel |
+| Command-F | Toggle video scaling |
+| Command-Shift-F | Toggle fullscreen |
+| Esc | Leave fullscreen |
+| Command-U | Show the USB device report |
+| Command-. | Stop |
 
-## AI の利用について
+## AI disclosure
 
-R One-Seg の一部は AI コーディングツール (Anthropic の Claude および OpenAI Codex) の支援を受けて開発しました。
-すべてのコードは作者がレビューし、テストしています。
+Parts of R One-Seg were developed with the assistance of AI coding tools
+(Anthropic's Claude and OpenAI Codex). All code has been reviewed and tested by
+the author.

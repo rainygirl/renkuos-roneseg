@@ -27,8 +27,8 @@ version $VERSION-$REVISION
 architecture $arch
 summary "$SUMMARY"
 description "$DESCRIPTION"
-packager "rainygirl <rainygirl@gmail.com>"
-vendor "rainygirl"
+packager "RENKU <renku@localhost>"
+vendor "RENKU"
 copyrights { "$COPYRIGHT" }
 licenses { "$LICENSE" }
 provides {
